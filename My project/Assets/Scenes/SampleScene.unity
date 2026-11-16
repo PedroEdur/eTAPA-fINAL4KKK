@@ -546,7 +546,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!212 &926645868
 SpriteRenderer:
   serializedVersion: 3
@@ -635,7 +635,7 @@ GameObject:
   - component: {fileID: 1024799821}
   m_Layer: 0
   m_Name: "Ch\xE3o"
-  m_TagString: Groud
+  m_TagString: Ground
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
