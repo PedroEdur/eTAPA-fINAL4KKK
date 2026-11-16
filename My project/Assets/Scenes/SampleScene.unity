@@ -465,7 +465,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   velocidade: 5
-  forcaPulo: 7
+  forcaPulo: 8.55
 --- !u!50 &832430413
 Rigidbody2D:
   serializedVersion: 5
@@ -541,12 +541,12 @@ GameObject:
   - component: {fileID: 926645869}
   - component: {fileID: 926645868}
   m_Layer: 0
-  m_Name: "Cen\xE1rio de Fundo"
+  m_Name: Background
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!212 &926645868
 SpriteRenderer:
   serializedVersion: 3
@@ -594,7 +594,7 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: -1
   m_MaskInteraction: 0
   m_Sprite: {fileID: -2753341585690652385, guid: b3ae1db6657e4f443b9b4efe7073904c, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
@@ -749,7 +749,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0, y: 0.0011721402}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0.07}
     pivot: {x: 0.5, y: 0.5}
@@ -759,7 +759,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 6.13, y: 0.71}
+  m_Size: {x: 6.13, y: 0.71234417}
   m_EdgeRadius: 0
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
