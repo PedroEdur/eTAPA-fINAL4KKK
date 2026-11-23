@@ -4,10 +4,13 @@ using UnityEngine.InputSystem;
 
 public class PlayerMovement : MonoBehaviour
 {
+    [Header("Movimentação")]
     public float velocidade = 5f;
     public float forcaPulo = 7f;
 
+    [Header("Componentes")]
     public SpriteRenderer spriteRenderer;
+    public Animator animator;
 
     private Rigidbody2D rb;
     private bool estaNoChao;
@@ -29,13 +32,11 @@ public class PlayerMovement : MonoBehaviour
         if (Keyboard.current.rightArrowKey.isPressed)
             movimento = 1f;
 
-        // Movimentação
         rb.linearVelocity = new Vector2(
             movimento * velocidade,
             rb.linearVelocity.y
         );
 
-        // Virar o sprite sem alterar seu tamanho
         if (movimento < 0)
         {
             spriteRenderer.flipX = true;
@@ -45,7 +46,10 @@ public class PlayerMovement : MonoBehaviour
             spriteRenderer.flipX = false;
         }
 
-        // Pular com espaço
+        animator.SetFloat("Velocidade", Mathf.Abs(movimento));
+
+        animator.SetBool("Pulando", !estaNoChao);
+
         if (Keyboard.current.spaceKey.wasPressedThisFrame && estaNoChao)
         {
             rb.linearVelocity = new Vector2(
@@ -54,15 +58,32 @@ public class PlayerMovement : MonoBehaviour
             );
 
             estaNoChao = false;
+
+            animator.SetBool("Pulando", true);
         }
     }
 
-    // Verificar se está no chão
     private void OnCollisionEnter2D(Collision2D collision)
     {
         if (collision.gameObject.CompareTag("Ground"))
         {
             estaNoChao = true;
+        }
+    }
+
+    private void OnCollisionStay2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Ground"))
+        {
+            estaNoChao = true;
+        }
+    }
+
+    private void OnCollisionExit2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Ground"))
+        {
+            estaNoChao = false;
         }
     }
 }
