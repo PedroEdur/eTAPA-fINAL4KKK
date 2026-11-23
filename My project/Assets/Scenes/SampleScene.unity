@@ -447,8 +447,8 @@ Transform:
   m_GameObject: {fileID: 832430409}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -7.4, y: -3.04, z: 0}
-  m_LocalScale: {x: 4.0735016, y: 4.0735016, z: 4.0735016}
+  m_LocalPosition: {x: -7.85, y: -3.1, z: 0}
+  m_LocalScale: {x: 4.0735016, y: 4.0849075, z: 4.0735016}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -466,7 +466,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovement
   velocidade: 5
-  forcaPulo: 7
+  forcaPulo: 15.59
   spriteRenderer: {fileID: 832430410}
   animator: {fileID: 832430415}
 --- !u!50 &832430413
@@ -530,17 +530,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.000000044703484, y: 0.0074533075}
+  m_Offset: {x: 0.007492453, y: 0.031194508}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 0.40625, y: 0.75}
+    oldSize: {x: 1, y: 1}
     newSize: {x: 1, y: 2}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.35667363, y: 0.68000865}
+  m_Size: {x: 0.3416888, y: 0.68799746}
   m_EdgeRadius: 0
 --- !u!95 &832430415
 Animator:
@@ -552,7 +552,7 @@ Animator:
   m_GameObject: {fileID: 832430409}
   m_Enabled: 1
   m_Avatar: {fileID: 0}
-  m_Controller: {fileID: 9100000, guid: 86f1f793535788d4985f665a209f52d8, type: 2}
+  m_Controller: {fileID: 9100000, guid: ee89453faa4fcc8459f0a19c47ba1337, type: 2}
   m_CullingMode: 0
   m_UpdateMode: 0
   m_ApplyRootMotion: 0
@@ -743,8 +743,8 @@ Transform:
   m_GameObject: {fileID: 1024799818}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 8.415, y: -6.3101, z: 0}
-  m_LocalScale: {x: 7.1486754, y: 4.972098, z: 0.3678}
+  m_LocalPosition: {x: 8.415, y: -6.2571, z: 0}
+  m_LocalScale: {x: 7.1486754, y: 5.1213703, z: 0.3678}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -783,7 +783,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0.0011721402}
+  m_Offset: {x: 0, y: -0.0046072453}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0.07}
     pivot: {x: 0.5, y: 0.5}
@@ -793,7 +793,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 6.13, y: 0.71234417}
+  m_Size: {x: 6.13, y: 0.7007854}
   m_EdgeRadius: 0
 --- !u!1660057539 &9223372036854775807
 SceneRoots:

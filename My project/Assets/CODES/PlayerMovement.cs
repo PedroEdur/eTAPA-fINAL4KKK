@@ -26,6 +26,7 @@ public class PlayerMovement : MonoBehaviour
 
         float movimento = 0f;
 
+        // Movimentação
         if (Keyboard.current.leftArrowKey.isPressed)
             movimento = -1f;
 
@@ -37,6 +38,7 @@ public class PlayerMovement : MonoBehaviour
             rb.linearVelocity.y
         );
 
+        // Virar o personagem
         if (movimento < 0)
         {
             spriteRenderer.flipX = true;
@@ -46,10 +48,13 @@ public class PlayerMovement : MonoBehaviour
             spriteRenderer.flipX = false;
         }
 
+        // Atualizar animação de caminhada
         animator.SetFloat("Velocidade", Mathf.Abs(movimento));
 
+        // Atualizar animação de pulo
         animator.SetBool("Pulando", !estaNoChao);
 
+        // Pular com espaço
         if (Keyboard.current.spaceKey.wasPressedThisFrame && estaNoChao)
         {
             rb.linearVelocity = new Vector2(
@@ -63,27 +68,12 @@ public class PlayerMovement : MonoBehaviour
         }
     }
 
+    // Detectar quando toca o chão
     private void OnCollisionEnter2D(Collision2D collision)
     {
         if (collision.gameObject.CompareTag("Ground"))
         {
             estaNoChao = true;
-        }
-    }
-
-    private void OnCollisionStay2D(Collision2D collision)
-    {
-        if (collision.gameObject.CompareTag("Ground"))
-        {
-            estaNoChao = true;
-        }
-    }
-
-    private void OnCollisionExit2D(Collision2D collision)
-    {
-        if (collision.gameObject.CompareTag("Ground"))
-        {
-            estaNoChao = false;
         }
     }
 }
