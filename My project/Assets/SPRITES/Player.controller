@@ -17,7 +17,7 @@ AnimatorStateTransition:
   m_Mute: 0
   m_IsExit: 0
   serializedVersion: 3
-  m_TransitionDuration: 0.25
+  m_TransitionDuration: 0.2678862
   m_TransitionOffset: 0
   m_ExitTime: 0
   m_HasExitTime: 0
@@ -160,9 +160,9 @@ AnimatorStateTransition:
   m_Mute: 0
   m_IsExit: 0
   serializedVersion: 3
-  m_TransitionDuration: 0.25
-  m_TransitionOffset: 0
-  m_ExitTime: 0.75
+  m_TransitionDuration: 0.22044003
+  m_TransitionOffset: 0.12273206
+  m_ExitTime: 0.52804595
   m_HasExitTime: 0
   m_HasFixedDuration: 1
   m_InterruptionSource: 0
@@ -237,9 +237,9 @@ AnimatorStateTransition:
   m_Mute: 0
   m_IsExit: 0
   serializedVersion: 3
-  m_TransitionDuration: 0.2981747
-  m_TransitionOffset: 0
-  m_ExitTime: 0.000000019614955
+  m_TransitionDuration: 0.39005148
+  m_TransitionOffset: 0.45165548
+  m_ExitTime: 0.49439862
   m_HasExitTime: 0
   m_HasFixedDuration: 1
   m_InterruptionSource: 0
