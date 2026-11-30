@@ -12,12 +12,30 @@ public class PlayerMovement : MonoBehaviour
     public SpriteRenderer spriteRenderer;
     public Animator animator;
 
+    [Header("Efeitos Sonoros")]
+    public AudioSource audioPulo;
+    public AudioSource audioPassos;
+    public AudioSource audioCenario;
+
     private Rigidbody2D rb;
     private bool estaNoChao;
 
     void Start()
     {
         rb = GetComponent<Rigidbody2D>();
+
+        // Música de fundo
+        if (audioCenario != null)
+        {
+            audioCenario.loop = true;
+            audioCenario.Play();
+        }
+
+        // Configurar passos
+        if (audioPassos != null)
+        {
+            audioPassos.loop = true;
+        }
     }
 
     void Update()
@@ -26,7 +44,7 @@ public class PlayerMovement : MonoBehaviour
 
         float movimento = 0f;
 
-        // Movimentação
+        // Movimentação pelas setas
         if (Keyboard.current.leftArrowKey.isPressed)
             movimento = -1f;
 
@@ -48,10 +66,10 @@ public class PlayerMovement : MonoBehaviour
             spriteRenderer.flipX = false;
         }
 
-        // Atualizar animação de caminhada
+        // Animação de caminhada
         animator.SetFloat("Velocidade", Mathf.Abs(movimento));
 
-        // Atualizar animação de pulo
+        // Animação de pulo
         animator.SetBool("Pulando", !estaNoChao);
 
         // Pular com espaço
@@ -65,6 +83,28 @@ public class PlayerMovement : MonoBehaviour
             estaNoChao = false;
 
             animator.SetBool("Pulando", true);
+
+            // Som do pulo
+            if (audioPulo != null)
+            {
+                audioPulo.Play();
+            }
+        }
+
+        // Som dos passos
+        if (movimento != 0 && estaNoChao)
+        {
+            if (audioPassos != null && !audioPassos.isPlaying)
+            {
+                audioPassos.Play();
+            }
+        }
+        else
+        {
+            if (audioPassos != null && audioPassos.isPlaying)
+            {
+                audioPassos.Stop();
+            }
         }
     }
 
@@ -74,6 +114,15 @@ public class PlayerMovement : MonoBehaviour
         if (collision.gameObject.CompareTag("Ground"))
         {
             estaNoChao = true;
+        }
+    }
+
+    // Detectar quando sai do chão
+    private void OnCollisionExit2D(Collision2D collision)
+    {
+        if (collision.gameObject.CompareTag("Ground"))
+        {
+            estaNoChao = false;
         }
     }
 }
