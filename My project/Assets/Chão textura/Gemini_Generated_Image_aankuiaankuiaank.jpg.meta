@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 385fe5b1e1e07094f88739aef8f73c37
+guid: af25b5c408b0f0e4585af8d267d2e710
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 699583735596844158
-    second: Captura de tela 2026-11-30 111932_0
+      213: -5571035539888978307
+    second: Gemini_Generated_Image_aankuiaankuiaank_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -178,13 +178,13 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Captura de tela 2026-11-30 111932_0
+      name: Gemini_Generated_Image_aankuiaankuiaank_0
       rect:
         serializedVersion: 2
         x: 0
         y: 0
-        width: 597
-        height: 598
+        width: 1024
+        height: 1024
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -193,8 +193,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: e7404e273bb65b900800000000000000
-      internalID: 699583735596844158
+      spriteID: d7647dd61b4bfa2b0800000000000000
+      internalID: -5571035539888978307
       vertices: []
       indices: 
       edges: []
@@ -213,7 +213,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Captura de tela 2026-11-30 111932_0: 699583735596844158
+      Gemini_Generated_Image_aankuiaankuiaank_0: -5571035539888978307
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
