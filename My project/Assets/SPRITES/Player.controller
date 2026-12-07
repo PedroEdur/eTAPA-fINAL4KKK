@@ -105,7 +105,7 @@ AnimatorStateMachine:
   m_StateMachineBehaviours: []
   m_AnyStatePosition: {x: 50, y: 20, z: 0}
   m_EntryPosition: {x: 50, y: 120, z: 0}
-  m_ExitPosition: {x: 800, y: 120, z: 0}
+  m_ExitPosition: {x: 790, y: 120, z: 0}
   m_ParentStateMachinePosition: {x: 800, y: 20, z: 0}
   m_DefaultState: {fileID: 2542679259205453549}
 --- !u!91 &9100000
@@ -160,9 +160,9 @@ AnimatorStateTransition:
   m_Mute: 0
   m_IsExit: 0
   serializedVersion: 3
-  m_TransitionDuration: 0.26088744
-  m_TransitionOffset: 0.17398694
-  m_ExitTime: 0.3162943
+  m_TransitionDuration: 0.16253592
+  m_TransitionOffset: 0.19847983
+  m_ExitTime: 0.36243048
   m_HasExitTime: 0
   m_HasFixedDuration: 1
   m_InterruptionSource: 0
@@ -237,9 +237,9 @@ AnimatorStateTransition:
   m_Mute: 0
   m_IsExit: 0
   serializedVersion: 3
-  m_TransitionDuration: 0.09452221
-  m_TransitionOffset: 0.09584939
-  m_ExitTime: 0.05088479
+  m_TransitionDuration: 0.042565025
+  m_TransitionOffset: 0.13562524
+  m_ExitTime: 0.07200109
   m_HasExitTime: 0
   m_HasFixedDuration: 1
   m_InterruptionSource: 0

@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: af25b5c408b0f0e4585af8d267d2e710
+guid: 5a8add441a9f110458a029924968ae46
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -5571035539888978307
-    second: Gemini_Generated_Image_aankuiaankuiaank_0
+      213: -1415764525814124683
+    second: Plataforma de Terra Pixelada Sombria (1)_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -37,7 +37,7 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
-    filterMode: 0
+    filterMode: 1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -178,23 +178,23 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Gemini_Generated_Image_aankuiaankuiaank_0
+      name: Plataforma de Terra Pixelada Sombria (1)_0
       rect:
         serializedVersion: 2
         x: 0
-        y: 0
-        width: 1024
-        height: 1024
+        y: 129
+        width: 2172
+        height: 448
       alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 95}
       customData: 
       outline: []
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: d7647dd61b4bfa2b0800000000000000
-      internalID: -5571035539888978307
+      spriteID: 57fef313aa13a5ce0800000000000000
+      internalID: -1415764525814124683
       vertices: []
       indices: 
       edges: []
@@ -203,7 +203,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 55da8c2514ea54f42b42c88fd6451c76
     internalID: 0
     vertices: []
     indices: 
@@ -213,7 +213,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Gemini_Generated_Image_aankuiaankuiaank_0: -5571035539888978307
+      Plataforma de Terra Pixelada Sombria (1)_0: -1415764525814124683
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
